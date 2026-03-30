@@ -1,25 +1,102 @@
-# 🍹 ATIVIDADE03CODINGMOBILE
 
-Projeto desenvolvido para a atividade de Coding Mobile.
+# 🍹 Buscar Drink - PWA
 
-## 📌 Atualização
+Este projeto é um aplicativo web que permite buscar informações sobre drinks usando uma API pública.
 
-Foi realizada uma atualização no projeto com melhorias na interface e responsividade, principalmente para dispositivos móveis.
+O sistema foi melhorado e transformado em um **PWA (Progressive Web App)** com foco em uso mobile e instalação no dispositivo.
 
-### Melhorias realizadas
-- Ajuste na posição da barra de busca
-- Melhorias nas cores do layout
-- Interface mais organizada
-- Melhor experiência no mobile
-- Correções no CSS
+-----------------------------------------------------------------------------------------------------------------------------
 
-## 💻 Tecnologias utilizadas
+# 🚀 Atualizações realizadas no projeto
+
+## 🎨 Melhoria de Design (Mobile First)
+- Layout ajustado para funcionar melhor em celulares.
+- Interface mais organizada e centralizada.
+- Campo de busca fixo na parte inferior no mobile.
+- Imagem do drink aparece somente após realizar uma busca.
+- Melhor espaçamento e visual mais limpo.
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+## 📱 Transformação em PWA
+O projeto agora funciona como um aplicativo instalável.
+
+Foram adicionados:
+- Arquivo `manifest.json`
+- `Service Worker (sw.js)`
+- Ícones do aplicativo
+- Configuração de tema do app
+- Funcionamento offline básico
+
+Agora o sistema pode ser instalado no celular ou computador.
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+## ⬇️ Botão de Instalação do App
+Foi criado um botão:
+
+**Instalar App**
+
+Ele aparece quando o navegador permite instalar o aplicativo.
+Ele aparece na tela do aplicativo para melhorar a instalção do app
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+## 🎤 Uso de Hardware do Dispositivo
+O projeto agora utiliza recursos do dispositivo:
+
+### Microfone
+O usuário pode pesquisar drinks por voz.
+
+### Vibração
+Quando um drink é encontrado, o celular vibra.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## ⚡ Melhorias para Lighthouse
+Foram feitas melhorias para aumentar a pontuação no Lighthouse:
+
+- Meta tags adicionadas
+- Manifest configurado corretamente
+- PWA 
+- Melhor acessibilidade
+- Melhor experiência mobile
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# 📂 Estrutura do Projeto
+
+
+----------------------------------------------------------------------------------------------------------------------------
+
+# 🌐 API utilizada
+TheCocktailDB
+
+https://www.thecocktaildb.com/
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# 📦 Tecnologias utilizadas
 - HTML
 - CSS
 - JavaScript
+- API REST
+- Service Worker
+- PWA
 
-## 🚀 Projeto no GitHub
-Repositório atualizado com a versão mais recente do projeto.
+---------------------------------------------------------------------------------------------------------------------------
 
-## Como Acessar
-A aplicação está online: (https://lambent-crepe-f92292.netlify.app)
+# 📱 Funcionalidades
+- Buscar drinks pelo nome
+- Ver imagem do drink
+- Ver ingredientes
+- Ver modo de preparo
+- Busca por voz
+- Instalar o aplicativo
+- Funcionar como app mobile
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# 👨‍💻 Autor
+Lucas Mendes 
+Projeto desenvolvido como atividade prática de desenvolvimento web e PWA.
