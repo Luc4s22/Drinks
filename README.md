@@ -1,4 +1,4 @@
-# 🍹 Buscar Drink - PWA
+#  Buscar Drink - PWA
 
 Este projeto é um aplicativo web que permite buscar informações sobre drinks usando uma API pública.
 
@@ -6,9 +6,9 @@ O sistema foi melhorado e transformado em um **PWA (Progressive Web App)** com f
 
 ------------------------------------------------------------------------------------------------------------------------------
 
-# 🚀 Atualizações realizadas no projeto
+#  Atualizações realizadas no projeto
 
-## 🎨 Melhoria de Design (Mobile First)
+##  Melhoria de Design (Mobile First)
 - Layout ajustado para funcionar melhor em celulares.
 - Interface mais organizada e centralizada.
 - Campo de busca fixo na parte inferior no mobile.
@@ -17,7 +17,7 @@ O sistema foi melhorado e transformado em um **PWA (Progressive Web App)** com f
 
 -------------------------------------------------------------------------------------------------------------------------------
 
-## 📱 Transformação em PWA
+##  Transformação em PWA
 O projeto agora funciona como um aplicativo instalável.
 
 Foram adicionados:
@@ -31,7 +31,7 @@ Agora o sistema pode ser instalado no celular ou computador.
 
 -------------------------------------------------------------------------------------------------------------------------------
 
-## ⬇️ Botão de Instalação do App
+##  Botão de Instalação do App
 Foi criado um botão:
 
 **Instalar App**
@@ -40,7 +40,7 @@ Ele aparece quando o navegador permite instalar o aplicativo.
 
 -------------------------------------------------------------------------------------------------------------------------------
 
-## 🎤 Uso de Hardware do Dispositivo
+##  Uso de Hardware do Dispositivo
 O projeto agora utiliza recursos do dispositivo:
 
 ### Microfone
@@ -51,7 +51,7 @@ Quando um drink é encontrado, o celular vibra.
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-## ⚡ Melhorias para Lighthouse
+##  Melhorias para Lighthouse
 Foram feitas melhorias para aumentar a pontuação no Lighthouse:
 
 - Meta tags adicionadas
@@ -62,19 +62,19 @@ Foram feitas melhorias para aumentar a pontuação no Lighthouse:
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-# 📂 Estrutura do Projeto
+#Estrutura do Projeto
 
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-# 🌐 API utilizada
+# API utilizada
 TheCocktailDB
 
 https://www.thecocktaildb.com/
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-# 📦 Tecnologias utilizadas
+# Tecnologias utilizadas
 - HTML
 - CSS
 - JavaScript
@@ -84,7 +84,7 @@ https://www.thecocktaildb.com/
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# 📱 Funcionalidades
+# Funcionalidades
 - Buscar drinks pelo nome
 - Ver imagem do drink
 - Ver ingredientes
@@ -99,7 +99,7 @@ https://www.thecocktaildb.com/
 A aplicação está online: (https://drinks03.netlify.app/)
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# 👨‍💻 Autor
+# Autor
 Lucas Mendes
 Estudante de Análise e Desenvolvimento de Sistemas 
 Faculade: Senac
