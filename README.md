@@ -95,6 +95,8 @@ https://www.thecocktaildb.com/
 
 
 ## Como acessar o app
+
+A aplicação está online: (https://drinks03.netlify.app/)
 ---------------------------------------------------------------------------------------------------------------------------------
 
 # 👨‍💻 Autor
