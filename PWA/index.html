@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buscar Drink</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+
+<meta name="theme-color" content="#0f0f34">
+</head>
+
+<body>
+<div class="container">
+
+<h1>🍹 Buscar Drink</h1>
+
+<button id="instalarApp">Instalar App</button>
+
+<div class="resultado">
+
+<img id="imagem" alt="Imagem do drink" style="display:none;">
+<h2 id="nome"></h2>
+
+<h3>Ingredientes</h3>
+<p id="ingredientes"></p>
+
+<h3>Modo de preparo</h3>
+<p id="modo"></p>
+</div>
+
+</div>
+
+<div class="area-busca">
+<input type="text" id="drink" placeholder="Digite ou fale o nome do drink">
+<button onclick="buscarDrink()">Buscar</button>
+<button onclick="falarDrink()">🎤</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
